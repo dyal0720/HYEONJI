@@ -1,0 +1,427 @@
+@charset "utf-8";
+
+@media screen and (max-width: 1440px) {
+  .banner {
+    width: 80%;
+  }
+
+  .hyeonji {
+    width: 90%;
+  }
+
+  .projectslide .swiper-slide img {
+    max-width: 500px;
+  }
+
+  .projectslide .swiper-slide h4 {
+    font-size: 2rem;
+  }
+
+  .projectslide {
+    padding-top: 6.5rem;
+  }
+
+  .together1,
+  .together2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 1240px) {
+  html {
+    font-size: 14px;
+  }
+
+  .projectslide .swiper-slide {
+    gap: 20px;
+  }
+
+  .tools h3 {
+    padding: 1rem 0;
+  }
+}
+
+@media screen and (max-width: 1040px) {
+  .projectslide .swiper-slide img {
+    max-width: 400px;
+  }
+
+  .design h3 {
+    background: url("../images/line-1.png") no-repeat 40% 40px/250px;
+  }
+
+  .projectslide {
+    width: 80%;
+  }
+
+  .together1 {
+    font-size: 1.4rem;
+  }
+
+  .together2 {
+    font-size: 1.2rem;
+  }
+
+  .project {
+    background: url(../images/page-bg.png) right top;
+    height: 550px;
+  }
+
+  .title1 {
+    background: url("../images/circle-2.png") no-repeat 59% /90px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .banner h2 {
+    font-size: 4rem;
+    background: url("../images/circle-1.png") no-repeat left bottom/200px;
+  }
+
+  .tools h3 {
+    background: url("../images/line-2.png") no-repeat 55% 110px/200px;
+  }
+
+  summary .icon::after {
+    content: "+";
+    font-size: 1.5rem;
+  }
+
+  .faq-container span {
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .banner {
+    flex-direction: column;
+  }
+
+  .bannertext .bb {
+    display: none;
+  }
+
+  .banner h2 {
+    background-position: 80% bottom;
+  }
+
+  .bannerimg .all {
+    top: 30px;
+    left: 30px;
+  }
+
+  .hyeonji .swiper-slide {
+    opacity: 1;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0);
+  }
+  .swnext, .swprev {
+    top: 90%;
+  }
+  .project {
+    height: 770px;
+    background: url(../images/page-bg.png) 90% top
+  }
+  .projectslide .swiper-slide {
+    flex-direction: column;
+    text-align: center;
+  }
+  .projectslide .swiper-slide a {
+    margin: 2rem auto;
+  }
+  .tool-icon img {
+    width: 80px;
+  }
+  .faq-image {
+    display: none;
+  }
+  .title1 {
+    background: url("../images/circle-2.png") no-repeat 64% /90px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+header ul {
+  display: flex;
+  flex-wrap: wrap;
+  width: 250px;
+  gap: 20px 20px;
+  justify-content: right;
+  list-style: none;
+}
+header ul li {
+  width: calc(50% -10px);
+  text-align: center;
+}
+ul li:last-child a {
+  background-color: #f41c4b;
+  color: white;
+  border-radius: 0px;
+  padding: 0;
+}
+.banner h2 {
+ font-size: 3rem;
+ background: url(../images/circle-1.png) no-repeat 260px 90% / 150px;
+}
+.design h3 {
+ background: url(../images/line-1.png) no-repeat 26% 45px / 250px;
+}
+.project {
+ height: 770px;
+background: url(../images/page-bg.png) 30% top;}
+.swprev1 {
+  top: 680px;
+}
+.swnext1{
+  top: 680px;
+}
+.tool-icon img {
+    width: 60px;
+  }
+.tools h3 {
+background: url(../images/line-2.png) no-repeat 60% 110px / 200px;
+      }
+.together1 {
+    font-size: 1.1rem;
+  }
+
+.together2 {
+    font-size: 1rem;
+  }
+.title1 {
+background: url(../images/circle-2.png) no-repeat 73% 3px/ 90px;
+}
+}
+
+@media screen and (max-width: 500px) {
+ .bannertext {
+   word-break: keep-all;
+  }
+  .banner h2 {
+    font-size: 2.8rem;
+    line-height: 3rem;
+    background: url("../images/circle-1.png") no-repeat -2% bottom /150px;
+  }
+.bannerimg .all {
+top: 280px;
+left: 10px;
+}
+.design h3 {
+background: url(../images/line-1.png) no-repeat 19% 45px / 240px;
+}
+.tool-icon img {
+  width: 50px;
+}
+.together1 {
+    font-size: 0.9rem;
+}
+.together2 {
+    font-size: 0.8rem;
+}
+.title1 {
+background: url(../images/circle-2.png) no-repeat 97% 3px/ 90px;
+}
+footer {
+  font-size: 0.7rem;
+}
+}
+
+@media screen and (max-width: 476px){
+.header {
+  flex-direction: column;
+  height: auto;
+  padding: 1rem;
+}
+.logo {
+  margin-bottom: 10px;
+  width: auto;
+}
+header ul {
+  width: 100%;
+  justify-content: space-around;
+  padding: 0;
+  margin-left: 2.5rem;
+  line-height: 0.5rem;
+}
+header ul li {
+  width: 40%;
+}
+header ul li a {
+  font-size: 0.8rem;
+}
+.banner{
+  text-align: center;
+}
+.banner h2 {
+  font-size: 2.8rem;
+  line-height: 3rem;
+  background: url(../images/circle-1.png) no-repeat center bottom / 150px;
+}
+.bannerimg .all {
+  top: 270px;
+  left: 10px;
+}
+.design h3 {
+  margin: 1rem;
+  font-size: 2rem;
+  background: url(../images/line-1.png) no-repeat 30% 27px / 160px;
+  }
+  .design p{
+    font-size: 1.3rem;
+  }
+.slide h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.project {
+  margin-top: 0;
+}
+.swprev1 {
+  top: 680px;
+}
+.swnext1{
+  top: 680px;
+}
+.projectslide .swiper-slide h4{
+  font-size: 1.5rem;
+}
+.projectslide .swiper-slide p {
+  font-size: 1.4rem;
+}
+.tools h3 {
+  font-size: 2rem;
+   background: url("../images/line-2.png") no-repeat 58% 80px/140px;
+}
+.title1 {
+  font-size: 2rem;
+  background: url("../images/circle-2.png") no-repeat 64% /70px;
+}
+}
+
+@media screen and (max-width: 410px){
+.bannerimg .all {
+  top: 235px;
+  left: 10px;
+}
+.design h3 {
+  margin: 1rem;
+  font-size: 2rem;
+  background: url(../images/line-1.png) no-repeat 26% 27px / 160px;
+  }
+  .design p{
+    font-size: 1.3rem;
+  }
+.slide h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.project {
+  margin-top: 0;
+}
+.swprev1 {
+  top: 680px;
+}
+.swnext1{
+  top: 680px;
+}
+.projectslide .swiper-slide img{
+  max-width: 300px;
+}
+.projectslide .swiper-slide h4{
+  font-size: 1.5rem;
+}
+.projectslide .swiper-slide p {
+  font-size: 1.4rem;
+}
+.tools h3 {
+  font-size: 2rem;
+   background: url("../images/line-2.png") no-repeat 58% 80px/140px;
+}
+.tool-icon img {
+  width: 40px;
+}
+.together1 {
+    font-size: 0.7rem;
+}
+.together2 {
+    font-size: 0.7rem;
+}
+.title1 {
+  font-size: 1.8rem;
+  background: url("../images/circle-2.png") no-repeat 66% /50px;
+}
+footer {
+  font-size: 0.6rem;
+}
+}
+
+@media screen and (max-width: 360px){
+.header {
+  flex-direction: column;
+  height: auto;
+  padding: 1rem;
+}
+.logo {
+  margin-bottom: 10px;
+  width: auto;
+}
+header ul {
+  width: 100%;
+  justify-content: space-around;
+  padding: 0;
+  margin-left: 2.5rem;
+  line-height: 0.5rem;
+}
+header ul li a {
+  font-size: 0.8rem;
+}
+.banner{
+  text-align: center;
+}
+.banner h2 {
+  font-size: 2.8rem;
+  line-height: 3rem;
+  background: url(../images/circle-1.png) no-repeat center bottom / 120px;
+}
+.bannerimg .all {
+  top: 210px;
+  left: 50px;
+}
+.design h3 {
+  margin: 1rem;
+  font-size: 2.2rem;
+  background: url(../images/line-1.png) no-repeat 10% 30px / 180px;
+    }
+.slide h3 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.project {
+  margin-top: 0;
+}
+.projectslide .swiper-slide h4{
+  font-size: 1.5rem;
+}
+.projectslide .swiper-slide p {
+  font-size: 1.4rem;
+}
+.tools h3 {
+  font-size: 2rem;
+   background: url("../images/line-2.png") no-repeat 63% 80px/140px;
+}
+.tool-icon img {
+  width: 35px;
+}
+.together1 {
+    font-size: 0.67rem;
+}
+.together2 {
+    font-size: 0.6rem;
+}
+.title1 {
+  font-size: 1.5rem;
+  background: url("../images/circle-2.png") no-repeat 65% /50px;
+}
+}
